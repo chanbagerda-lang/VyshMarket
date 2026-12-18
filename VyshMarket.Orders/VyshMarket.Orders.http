@@ -1,0 +1,6 @@
+@VyshMarket.Orders_HostAddress = http://localhost:5255
+
+GET {{VyshMarket.Orders_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
